@@ -38,4 +38,4 @@ INNER JOIN skills_job_dim ON
 INNER JOIN skills_dim ON
     skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY 
-        salary_year_avg DESC
+        salary_year_avg DESC;
