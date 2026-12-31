@@ -50,7 +50,7 @@ FROM skills_demand
 INNER JOIN top_paying_skills ON
     skills_demand.id = top_paying_skills.id
 WHERE
-    demand_count > 10
+    skills_demand.num_of_postings > 10
 ORDER BY 
     avg_salary DESC,
     demand_count DESC
